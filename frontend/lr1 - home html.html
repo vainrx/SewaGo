@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> SewaGo - Vehicle Rental </title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+        <script src = "book-now.js" ></script>
+        <script src="app.js"></script>
+
+    <body>
+            <img src = "sewago logo2.png" alt = SewaGo Logo" width = "100" height = "50">
+        <header>
+            <nav>
+                <a href="lr1 - home html.html">Home</a>
+                <a href="lr1 - about us html.html">About Us</a>
+                <a href="lr1 - contact html.html">Contact</a>
+            </nav>
+        </header>
+            <hr>
+
+        <main id="home">
+            <section>
+            <img src = "sewago logo2.png" alt = SewaGo Logo" width = "400" height = "200">
+            <h3> Unlimited Vehicle Choices · Cheapest Price Across Klang Valley · Fast & Trusted Service
+            </section>
+
+            <section>
+                <h2> Every vehicle imaginable, <br>
+                    at your demand. </h2>
+                <p> Luxury cars, heavy tractors, drones, motorcycles, lorries and helicopters — all in one call away. 
+                    Inspected, serviced and delivered to you in top condition.</p>
+                <P> <a href= "#book"> Book Now  </a>
+                    <a href= "#catalogue" > Browse Catalogue </a>
+                </P>
+                <img src = "jesko.jpeg" alt = "Luxury car" width = 372 height = 272>
+            </section>
+
+            <section id="filter">
+                <h3> Find a Vehicle </h3>
+                <form id="filterForm">
+                    <p>
+                        <label for="fModel">Vehicle Model:</label>
+                        <input type="text" id="fModel" placeholder="e.g. Corolla">
+                    </p>
+                    <p>
+                        <label for="fType">Vehicle Type:</label>
+                        <select id="fType">
+                            <option value="">All Types</option>
+                            <option value="Car">Car</option>
+                            <option value="Motorcycle">Motorcycle</option>
+                            <option value="Van">Van</option>
+                            <option value="Lorry">Truck / Lorry</option>
+                            <option value="Tractor">Tractor</option>
+                            <option value="Boat">Boat</option>
+                            <option value="Yatch">Yatch</option>
+                            <option value="Helicopter">Helicopter</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="fMin">Min Price (RM/Day):</label>
+                        <input type="number" id="fMin" min="0" placeholder="0">
+                        <label for="fMax">Max Price (RM/Day):</label>
+                        <input type="number" id="fMax" min="0" placeholder="Any">
+                    </p>
+                    <p>
+                        <input type="reset" value="Clear Filters">
+                    </p>
+                </form>
+                <p id="resultCount"></p>
+            </section>
+
+            <section id="catalogue">
+                <h2> Catalogue </h2>
+
+                <!-- CARS -->
+                <article class="vehicle" data-model="Perodua Myvi" data-type="Car" data-price="90">
+                    <img src="myvi.jpeg" alt="Perodua Myvi" width="300" height="180">
+                    <h3> Perodua Myvi </h3>
+                    <p> Type : Car </p>
+                    <p> Transmission : Automatic </p>
+                    <p> Capacity : 5-Seater </p>
+                    <p> Fuel Type : Petrol </p>
+                    <h3>RM 90/Day</h3>
+                    <p><input type="submit" value="Book Now"></p>
+                </article>
+
+                <article class="vehicle" data-model="Toyota Corolla Altis" data-type="Car" data-price="150">
+                    <img src="toyota_corolla-altis_brochure_218_720x430px.png" alt="Toyota Corolla Altis" width="300" height="180">
+                    <h3> Toyota Corolla Altis </h3>
+                    <p> Type : Car </p>
+                    <p> Transmission : Automatic </p>
+                    <p> Capacity : 5-Seater </p>
+                    <p> Fuel Type : Petrol </p>
+                    <h3>RM 150/Day</h3>
+                    <p><input type="submit" value="Book Now"></p>
+                </article>
+
+                <article class="vehicle" data-model="Koenigsegg Jesko" data-type="Car" data-price="8000">
+                    <img src="jesko.jpeg" alt="Koenigsegg Jesko" width="300" height="180">
+                    <h3> Koenigsegg Jesko </h3>
+                    <p> Type : Car </p>
+                    <p> Transmission : Automatic </p>
+                    <p> Capacity : 2-Seater </p>
+                    <p> Fuel Type : Petrol </p>
+                    <h3>RM 8000/Day</h3>
+                    <p><input type="submit" value="Book Now"></p>
+                </article>
+
+                <!-- MOTORCYCLES -->
+                <article class="vehicle" data-model="Honda RS150R" data-type="Motorcycle" data-price="45">
+                    <img src="rs150r.jpeg" alt="Honda RS150R" width="300" height="180">
+                    <h3> Honda RS150R </h3>
+                    <p> Type : Motorcycle </p>
+                    <p> Transmission : Manual </p>
+                    <p> Capacity : 2 Pax </p>
+                    <p> Fuel Type : Petrol </p>
+                    <h3>RM 45/Day</h3>
+                    <p><input type="submit" value="Book Now"></p>
+                </article>
+
+                <article class="vehicle" data-model="Yamaha Y15ZR" data-type="Motorcycle" data-price="50">
+                    <img src="y15zr.jpeg" alt="Yamaha Y15ZR" width="300" height="180">
+                    <h3> Yamaha Y15ZR </h3>
+                    <p> Type : Motorcycle </p>
+                    <p> Transmission : Manual </p>
+                    <p> Capacity : 2 Pax </p>
+                    <p> Fuel Type : Petrol </p>
+                    <h3>RM 50/Day</h3>
+                    <p><input type="submit" value="Book Now"></p>
+                </article>
+
+                <article class="vehicle" data-model="Kawasaki Ninja 400" data-type="Motorcycle" data-price="120">
+                    <img src="ninja400.jpeg" alt="Kawasaki Ninja 400" width="300" height="180">
+                    <h3> Kawasaki Ninja 400 </h3>
+                    <p> Type : Motorcycle </p>
+                    <p> Transmission : Manual </p>
+                    <p> Capacity : 2 Pax </p>
+                    <p> Fuel Type : Petrol </p>
+                    <h3>RM 120/Day</h3>
+                    <p><input type="submit" value="Book Now"></p>
+                </article>
+
+                <article class="vehicle" data-model="Ducati Panigale V4" data-type="Motorcycle" data-price="450">
+                    <img src="panigalev4.jpeg" alt="Ducati Panigale V4" width="300" height="180">
+                    <h3> Ducati Panigale V4 </h3>
+                    <p> Type : Motorcycle </p>
+                    <p> Transmission : Manual </p>
+                    <p> Capacity : 2 Pax </p>
+                    <p> Fuel Type : Petrol </p>
+                    <h3>RM 450/Day</h3>
+                    <p><input type="submit" value="Book Now"></p>
+                </article>
+
+                <!-- VANS -->
+                <article class="vehicle" data-model="Toyota Hiace" data-type="Van" data-price="300">
+                    <img src="hiace.jpeg" alt="Toyota Hiace" width="300" height="180">
+                    <h3> Toyota Hiace </h3>
+                    <p> Type : Van </p>
+                    <p> Transmission : Automatic </p>
+                    <p> Capacity : 12-Seater </p>
+                    <p> Fuel Type : Diesel </p>
+                    <h3>RM 300/Day</h3>
+                    <p><input type="submit" value="Book Now"></p>
+                </article>
+
+                <article class="vehicle" data-model="Toyota Alphard" data-type="Van" data-price="450">
+                    <img src="alphard.jpeg" alt="Toyota Alphard" width="300" height="180">
+                    <h3> Toyota Alphard </h3>
+                    <p> Type : Van </p>
+                    <p> Transmission : Automatic </p>
+                    <p> Capacity : 7-Seater </p>
+                    <p> Fuel Type : Petrol </p>
+                    <h3>RM 450/Day</h3>
+                    <p><input type="submit" value="Book Now"></p>
+                </article>
+
+                <!-- LORRIES -->
+                <article class="vehicle" data-model="Isuzu NPR 3-Tonne" data-type="Lorry" data-price="350">
+                    <img src="isuzunpr.jpeg" alt="Isuzu NPR 3-Tonne Lorry" width="300" height="180">
+                    <h3> Isuzu NPR 3-Tonne </h3>
+                    <p> Type : Lorry </p>
+                    <p> Transmission : Manual </p>
+                    <p> Capacity : 3 Tonnes </p>
+                    <p> Fuel Type : Diesel </p>
+                    <h3>RM 350/Day</h3>
+                    <p><input type="submit" value="Book Now"></p>
+                </article>
+
+                <article class="vehicle" data-model="Hino 500 Tipper" data-type="Lorry" data-price="650">
+                    <img src="hino500.jpeg" alt="Hino 500 Tipper Lorry" width="300" height="180">
+                    <h3> Hino 500 Tipper </h3>
+                    <p> Type : Lorry </p>
+                    <p> Transmission : Manual </p>
+                    <p> Capacity : 10 Tonnes </p>
+                    <p> Fuel Type : Diesel </p>
+                    <h3>RM 650/Day</h3>
+                    <p><input type="submit" value="Book Now"></p>
+                </article>
+
+                <!-- TRACTORS -->
+                <article class="vehicle" data-model="Kubota M7040" data-type="Tractor" data-price="400">
+                    <img src="kubotam7040.jpeg" alt="Kubota M7040 Tractor" width="300" height="180">
+                    <h3> Kubota M7040 </h3>
+                    <p> Type : Tractor </p>
+                    <p> Transmission : Manual </p>
+                    <p> Capacity : 1 Operator </p>
+                    <p> Fuel Type : Diesel </p>
+                    <h3>RM 400/Day</h3>
+                    <p><input type="submit" value="Book Now"></p>
+                </article>
+
+                <article class="vehicle" data-model="Massey Ferguson 4707" data-type="Tractor" data-price="480">
+                    <img src="mf4707.jpeg" alt="Massey Ferguson 4707 Tractor" width="300" height="180">
+                    <h3> Massey Ferguson 4707 </h3>
+                    <p> Type : Tractor </p>
+                    <p> Transmission : Manual </p>
+                    <p> Capacity : 1 Operator </p>
+                    <p> Fuel Type : Diesel </p>
+                    <h3>RM 480/Day</h3>
+                    <p><input type="submit" value="Book Now"></p>
+                </article>
+
+                <article class="vehicle" data-model="John Deere 6120M" data-type="Tractor" data-price="750">
+                    <img src="jd6120.jpeg" alt="John Deere 6120M Tractor" width="300" height="180">
+                    <h3> John Deere 6120M </h3>
+                    <p> Type : Tractor </p>
+                    <p> Transmission : Automatic </p>
+                    <p> Capacity : 1 Operator </p>
+                    <p> Fuel Type : Diesel </p>
+                    <h3>RM 750/Day</h3>
+                    <p><input type="submit" value="Book Now"></p>
+                </article>
+
+                <!-- BOATS / YACHTS -->
+                <article class="vehicle" data-model="Sea Ray Sundancer" data-type="Boat" data-price="1200">
+                    <img src="searay.jpeg" alt="Sea Ray Sundancer" width="300" height="180">
+                    <h3> Sea Ray Sundancer </h3>
+                    <p> Type : Boat </p>
+                    <p> Transmission : Automatic </p>
+                    <p> Capacity : 8 Pax </p>
+                    <p> Fuel Type : Petrol </p>
+                    <h3>RM 1200/Day</h3>
+                    <p><input type="submit" value="Book Now"></p>
+                </article>
+
+                <article class="vehicle" data-model="Leopard Catamaran" data-type="Yatch" data-price="3000">
+                    <img src="yatch.jpeg" alt="Leopard Catamaran" width="300" height="180">
+                    <h3> Leopard Catamaran </h3>
+                    <p> Type : Yatch </p>
+                    <p> Transmission : Manual </p>
+                    <p> Capacity : 10 Pax </p>
+                    <p> Fuel Type : Diesel </p>
+                    <h3>RM 3000/Day</h3>
+                    <p><input type="submit" value="Book Now"></p>
+                </article>
+
+                <!-- HELICOPTER -->
+                <article class="vehicle" data-model="Robinson R44" data-type="Helicopter" data-price="6000">
+                    <img src="r44.jpeg" alt="Robinson R44 Helicopter" width="300" height="180">
+                    <h3> Robinson R44 </h3>
+                    <p> Type : Helicopter </p>
+                    <p> Transmission : Manual </p>
+                    <p> Capacity : 4-Seater </p>
+                    <p> Fuel Type : Avgas </p>
+                    <h3>RM 6000/Day</h3>
+                    <p><input type="submit" value="Book Now"></p>
+                </article>
+
+                <!-- OTHER (DRONES) -->
+                <article class="vehicle" data-model="DJI Agras T40 Drone" data-type="Other" data-price="500">
+                    <img src="djit40.jpeg" alt="DJI Agras T40 Drone" width="300" height="180">
+                    <h3> DJI Agras T40 Drone </h3>
+                    <p> Type : Other (Drone) </p>
+                    <p> Transmission : Remote Controlled </p>
+                    <p> Capacity : 40 kg Payload </p>
+                    <p> Fuel Type : Electric </p>
+                    <h3>RM 500/Day</h3>
+                    <p><input type="submit" value="Book Now"></p>
+                </article>
+
+                <p id="noResults" hidden> No vehicles match your search. </p>
+            </section>
+        </main>
+
+            <footer id="footer">
+            <img src = "sewago logo2.png" alt = SewaGo Logo" width = "100" height = "50">
+            <p>Drive your next chapter.</p>
+            <nav>
+                <a href="lr1 - home html.html">Home</a>
+                <a href="lr1 - about us html.html">About Us</a>
+                <a href="lr1 - contact html.html">Contact</a>
+            </nav>
+            <p id="contact">&copy; SewaGo. All rights reserved. All vehicles. All journeys. One SewaGo.</p>
+            </footer>
+
+            <script>
+            const form      = document.getElementById("filterForm");
+            const fModel    = document.getElementById("fModel");
+            const fType     = document.getElementById("fType");
+            const fMin      = document.getElementById("fMin");
+            const fMax      = document.getElementById("fMax");
+            const count     = document.getElementById("resultCount");
+            const noResults = document.getElementById("noResults");
+
+            function applyFilter() {
+                const model = fModel.value.trim().toLowerCase();
+                const type  = fType.value;
+                const min   = fMin.value === "" ? 0 : Number(fMin.value);
+                const max   = fMax.value === "" ? Infinity : Number(fMax.value);
+
+                const cards = document.querySelectorAll(".vehicle");
+                let shown = 0;
+
+                cards.forEach(function (card) {
+                    const cModel = card.dataset.model.toLowerCase();
+                    const cType  = card.dataset.type;
+                    const cPrice = Number(card.dataset.price);
+
+                    const match =
+                        cModel.includes(model) &&
+                        (type === "" || cType === type) &&
+                        cPrice >= min && cPrice <= max;
+
+                    card.hidden = !match;
+                    if (match) shown++;
+                });
+
+                count.textContent = shown + " of " + cards.length + " vehicles shown";
+                noResults.hidden = shown !== 0;
+            }
+
+            form.addEventListener("input", applyFilter);
+            form.addEventListener("change", applyFilter);
+            form.addEventListener("submit", function (e) { e.preventDefault(); });
+            form.addEventListener("reset", function () { setTimeout(applyFilter, 0); });
+
+            applyFilter();
+        </script>
+
+
+    </body>
+</html>
