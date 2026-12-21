@@ -19,7 +19,7 @@ const DEV_MODE = true;
 // payment provider: then only the provider's server-to-server callback may mark a payment as Paid.
 const SIMULATE_GATEWAY = true;
 
-const HOME_URL = 'lr1 - home html.html';   // where "Back to Sewago" links to
+const HOME_URL = '/sewago-integrated/frontend/lr1%20-%20home%20html.html';   // where "Back to Sewago" links to
 
 function h($s): string {
     return htmlspecialchars((string)$s, ENT_QUOTES, 'UTF-8');
